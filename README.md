@@ -80,3 +80,36 @@ This project helped me understand the basics of frontend web development and how
 ---
 
 ⭐ Thank you for checking out my project!
+
+## Internship
+
+This project was built during the remote [web development internship](https://www.skill-me-intern.in/internships/full-stack-web-development?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+
+[![SkillMe web development internship](https://img.shields.io/static/v1?label=SkillMe&message=web%20development%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=4037)
+
+Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=4037
+
+Week 1 task completed at SkillMe (@SkillMe)! 🚀
+
+My submission for "Week 1 Task" was just approved for the Full Stack Engineer Virtual Internship.
+
+At SkillMe, interns complete real-world projects week by week and build tamper-proof Proof of Work.
+
+📊 Milestone Highlights:
+• Milestone: Week 1 — Week 1 Task
+• Status: Submission Approved & Verified ✅
+• Total Submissions Approved: 1
+• Current Score: 25 pts
+
+🔗 Verified LinkedIn Milestone Post:
+👉 https://www.linkedin.com/posts/priyanshu-kumar-01a818396_skillme-webdevelopmentinternship-internship-ugcPost-7543038897597947904-ZuwE/
+
+🌐 View my live Proof of Work portfolio:
+👉 https://www.skill-me-intern.in/portfolio.html?student_id=4037
+
+💼 Want to do the remote web development internship too? Apply at SkillMe:
+👉 https://www.skill-me-intern.in/internships/full-stack-web-development?utm_source=linkedin&utm_medium=student_post&utm_campaign=milestone
+
+Follow SkillMe on LinkedIn: https://www.linkedin.com/company/skill-me-intern/
+
+#SkillMe #ProofOfWork #WebDevelopment #SoftwareEngineering #TechInternship
